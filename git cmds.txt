@@ -1,0 +1,40 @@
+git init
+
+git add .
+
+git commit -m "using torch"
+
+git branch -M main
+
+git remote add origin https://github.com/username/repo-name.git
+
+git push -u origin main
+
+
+git status
+
+
+rmdir /s /q .git  ---> Remove git init
+================================================================================
+Conda cmd: 
+
+conda create -p venv python==3.10 -y
+
+conda activate venv/
+
+pip install -r requirements.txt
+
+=============================================================================
+Uv PAckage manager:
+
+1. Initialize uv Project
+-> uv init   
+
+2. Create Virtual Environment
+-> uv venv
+
+3. Activate Environment (Windows)
+-> .venv\Scripts\activate
+
+4. Install Dependencies
+-> uv add openai langchain networkx pandas fastapi uvicorn
