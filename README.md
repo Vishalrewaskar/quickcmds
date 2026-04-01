@@ -29,4 +29,5 @@ uv init
 uv venv
 .venv\Scripts\activate
 uv add openai langchain networkx pandas fastapi uvicorn
+uv pip install -r requirements.txt
 ```
